@@ -1,0 +1,17 @@
+2026-12-11 20:22:56,400 | INFO | INGEST: 48842 rows, 15 columns (expected 48842 x 15)
+2026-12-11 20:22:56,428 | INFO | INGEST: raw sha256 = 8f970e20c9991979ec0a9ccb65ce97543d678709a2c6f8ef23f7fb32f40adddc
+2026-12-11 20:22:56,690 | INFO | VALIDATE: 0 type violations, 0 range violations, labels ok=True
+2026-12-11 20:22:56,690 | INFO | VALIDATE: missing in workclass       NaN=2799  '?'=0
+2026-12-11 20:22:56,691 | INFO | VALIDATE: missing in occupation      NaN=2809  '?'=0
+2026-12-11 20:22:56,691 | INFO | VALIDATE: missing in native-country  NaN=857  '?'=0
+2026-12-11 20:22:56,819 | INFO | LABEL AUDIT (all 14 features): 5 conflicting groups, 10 rows involved
+2026-12-11 20:22:56,911 | INFO | LABEL AUDIT (14 features without fnlwgt): 1029 conflicting groups, 3873 rows involved
+2026-12-11 20:22:56,923 | INFO | LABEL AUDIT: saved 50-row sample (0 automatic range violations in it)
+2026-12-11 20:22:57,073 | INFO | SPLIT: train=34189 test=14653 (stratified, seed=42)
+2026-12-11 20:22:57,378 | INFO | CLEAN: dropping 24 exact duplicate rows from TRAIN only
+2026-12-11 20:22:59,625 | INFO | LOGREG without derived features: acc=0.8540 f1=0.6601
+2026-12-11 20:22:59,625 | INFO | LOGREG with derived features:    acc=0.8578 f1=0.6696
+2026-12-11 20:22:59,719 | INFO | Saved fitted preprocessor to results/preprocessor.joblib
+2026-12-11 20:22:59,729 | INFO | Saved results/classifier.joblib, results/model_pipeline.joblib, results/metrics.json
+2026-12-11 20:23:12,341 | INFO | PROCESSED DATA SHA256: 1050f4aebc61c0cd9c98320f7c8b374b578f6a19e99308345707cc705a14bbe2
+2026-12-11 20:23:12,349 | INFO | DONE. See the results/ folder and data_card.md

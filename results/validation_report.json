@@ -1,0 +1,200 @@
+{
+  "rows": 48842,
+  "cols": 15,
+  "types": {
+    "age": {
+      "expected": "int",
+      "actual": "int64",
+      "ok": true
+    },
+    "workclass": {
+      "expected": "category",
+      "actual": "category",
+      "ok": true
+    },
+    "fnlwgt": {
+      "expected": "int",
+      "actual": "int64",
+      "ok": true
+    },
+    "education": {
+      "expected": "category",
+      "actual": "category",
+      "ok": true
+    },
+    "education-num": {
+      "expected": "int",
+      "actual": "int64",
+      "ok": true
+    },
+    "marital-status": {
+      "expected": "category",
+      "actual": "category",
+      "ok": true
+    },
+    "occupation": {
+      "expected": "category",
+      "actual": "category",
+      "ok": true
+    },
+    "relationship": {
+      "expected": "category",
+      "actual": "category",
+      "ok": true
+    },
+    "race": {
+      "expected": "category",
+      "actual": "category",
+      "ok": true
+    },
+    "sex": {
+      "expected": "category",
+      "actual": "category",
+      "ok": true
+    },
+    "capital-gain": {
+      "expected": "int",
+      "actual": "int64",
+      "ok": true
+    },
+    "capital-loss": {
+      "expected": "int",
+      "actual": "int64",
+      "ok": true
+    },
+    "hours-per-week": {
+      "expected": "int",
+      "actual": "int64",
+      "ok": true
+    },
+    "native-country": {
+      "expected": "category",
+      "actual": "category",
+      "ok": true
+    },
+    "income": {
+      "expected": "category",
+      "actual": "category",
+      "ok": true
+    }
+  },
+  "missing": {
+    "age": {
+      "nan": 0,
+      "question_mark": 0
+    },
+    "workclass": {
+      "nan": 2799,
+      "question_mark": 0
+    },
+    "fnlwgt": {
+      "nan": 0,
+      "question_mark": 0
+    },
+    "education": {
+      "nan": 0,
+      "question_mark": 0
+    },
+    "education-num": {
+      "nan": 0,
+      "question_mark": 0
+    },
+    "marital-status": {
+      "nan": 0,
+      "question_mark": 0
+    },
+    "occupation": {
+      "nan": 2809,
+      "question_mark": 0
+    },
+    "relationship": {
+      "nan": 0,
+      "question_mark": 0
+    },
+    "race": {
+      "nan": 0,
+      "question_mark": 0
+    },
+    "sex": {
+      "nan": 0,
+      "question_mark": 0
+    },
+    "capital-gain": {
+      "nan": 0,
+      "question_mark": 0
+    },
+    "capital-loss": {
+      "nan": 0,
+      "question_mark": 0
+    },
+    "hours-per-week": {
+      "nan": 0,
+      "question_mark": 0
+    },
+    "native-country": {
+      "nan": 857,
+      "question_mark": 0
+    },
+    "income": {
+      "nan": 0,
+      "question_mark": 0
+    }
+  },
+  "range_violations": {
+    "age": {
+      "allowed": [
+        17,
+        90
+      ],
+      "violations": 0,
+      "observed_min": 17.0,
+      "observed_max": 90.0,
+      "example_row_indices": []
+    },
+    "hours-per-week": {
+      "allowed": [
+        1,
+        99
+      ],
+      "violations": 0,
+      "observed_min": 1.0,
+      "observed_max": 99.0,
+      "example_row_indices": []
+    },
+    "capital-gain": {
+      "allowed": [
+        0,
+        99999
+      ],
+      "violations": 0,
+      "observed_min": 0.0,
+      "observed_max": 99999.0,
+      "example_row_indices": []
+    },
+    "capital-loss": {
+      "allowed": [
+        0,
+        4356
+      ],
+      "violations": 0,
+      "observed_min": 0.0,
+      "observed_max": 4356.0,
+      "example_row_indices": []
+    }
+  },
+  "label_check": {
+    "observed": [
+      "<=50K",
+      ">50K"
+    ],
+    "ok": true
+  },
+  "extra_checks": {
+    "education_vs_education-num_inconsistent_groups": 0,
+    "exact_duplicate_rows_in_full_data(not dropped)": 52
+  },
+  "summary": {
+    "type_violations": 0,
+    "range_violations": 0
+  }
+}

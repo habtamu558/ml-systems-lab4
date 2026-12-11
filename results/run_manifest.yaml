@@ -1,0 +1,56 @@
+config:
+  seed: 42
+  test_size: 0.3
+  dataset:
+    name: adult
+    version: 2
+    target_raw: class
+    target: income
+    positive_label: '>50K'
+    expected_rows: 48842
+    expected_cols: 15
+  clip:
+    lower: 1
+    upper: 99
+  ranges:
+    age:
+    - 17
+    - 90
+    hours-per-week:
+    - 1
+    - 99
+    capital-gain:
+    - 0
+    - 99999
+    capital-loss:
+    - 0
+    - 4356
+  audit:
+    n_sample: 50
+  paths:
+    raw: data/raw/adult_raw.csv
+    processed: data/processed
+    results: results
+sha256:
+  train_processed.csv: b02aa17facad6b72faacbde8fa041ee2c9b05772458e7b79acd32d06b92483ab
+  test_processed.csv: a077b7d7da2a65f96996273e99f93f6ba3e312e8c91ed74faf742c35c591ef6d
+metrics:
+- model: without_derived
+  accuracy: 0.854
+  f1: 0.6601
+- model: with_derived
+  accuracy: 0.8578
+  f1: 0.6696
+label_audit:
+  duplicate_conflicts:
+    conflicting_groups: 5
+    conflicting_rows: 10
+  impossible_values:
+    education_with_multiple_education_num: []
+    husband_but_female: 1
+    wife_but_male: 3
+    age_under_20_with_masters_or_higher: 1
+versions:
+  python: 3.14.10
+  sklearn: 1.9.1
+  pandas: 3.1.1

@@ -1,0 +1,11 @@
+{
+  "all 14 features": {
+    "conflicting_feature_groups": 5,
+    "rows_involved": 10
+  },
+  "14 features without fnlwgt": {
+    "conflicting_feature_groups": 1029,
+    "rows_involved": 3873
+  },
+  "sample_automatic_range_violations": 0
+}

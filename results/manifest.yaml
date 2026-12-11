@@ -1,0 +1,41 @@
+config:
+  dataset:
+    name: adult
+    version: 2
+    expected_rows: 48842
+    expected_cols: 15
+  seed: 42
+  test_size: 0.3
+  clip_percentiles:
+  - 1
+  - 99
+  audit_sample_size: 50
+raw_sha256: 8f970e20c9991979ec0a9ccb65ce97543d678709a2c6f8ef23f7fb32f40adddc
+processed_sha256: 1050f4aebc61c0cd9c98320f7c8b374b578f6a19e99308345707cc705a14bbe2
+processed_files:
+- adult_train_processed.csv
+- adult_test_processed.csv
+shapes:
+  train_rows: 34165
+  test_rows: 14653
+  n_features_out: 107
+metrics:
+  without_derived:
+    accuracy: 0.8539548215382515
+    f1: 0.6601016518424396
+  with_derived:
+    accuracy: 0.8577765645260357
+    f1: 0.6696258719086874
+label_audit:
+  all 14 features:
+    conflicting_feature_groups: 5
+    rows_involved: 10
+  14 features without fnlwgt:
+    conflicting_feature_groups: 1029
+    rows_involved: 3873
+  sample_automatic_range_violations: 0
+versions:
+  python: 3.14.10
+  sklearn: 1.9.1
+  pandas: 3.1.1
+  numpy: 2.5.5

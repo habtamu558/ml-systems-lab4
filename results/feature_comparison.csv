@@ -1,0 +1,3 @@
+model,accuracy,f1
+without_derived,0.854,0.6601
+with_derived,0.8578,0.6696
